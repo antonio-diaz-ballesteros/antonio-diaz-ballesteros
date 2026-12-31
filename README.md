@@ -14,7 +14,7 @@ I enjoy solving hard problems with maths and code. I'm especially interested in 
 
 ## Toolbox
 
-Python (NumPy, pandas, SciPy, scikit-learn, Matplotlib, Plotly, Streamlit) · MATLAB · Power BI · Git
+Python (NumPy, pandas, SciPy, scikit-learn, Matplotlib, Plotly, Streamlit) · MATLAB · Power BI · Bash · Linux · Git
 
 ## Highlights
 
